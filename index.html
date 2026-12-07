@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Git Workflow Cheatsheet — Bites the Dust Edition</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #120b18; color: #f3eaf7; margin: 0; padding: 2rem; }
+    main { max-width: 720px; margin: 0 auto; background: #1e1229; padding: 1.75rem; border-radius: 12px; border: 1px solid #ec407a55; }
+    h1 { color: #ffd54f; margin-top: 0; }
+    code { background: #2c1b3d; color: #ff80ab; padding: 0.2rem 0.45rem; border-radius: 5px; }
+    li { margin: 0.65rem 0; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Git Workflow Cheatsheet</h1>
+    <ul>
+      <li><code>git status</code> — Inspect modified and staged files</li>
+      <li><code>git switch -c feat/new</code> — Create a clean feature branch</li>
+      <li><code>git add . &amp;&amp; git commit -m "message"</code> — Save a snapshot</li>
+      <li><code>git push -u origin main</code> — Upload commits to GitHub</li>
+      <li><code>git reset --soft HEAD~1</code> — "Bites the Dust" rewind last commit safely</li>
+    </ul>
+  </main>
+</body>
+</html>
